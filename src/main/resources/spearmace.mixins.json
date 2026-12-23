@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ua.spearmace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftAccessor", "GameModeAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
